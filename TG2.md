@@ -3,34 +3,34 @@
 
 # Wireframe do Site - 
 
-### Landing Page
+**Landing Page**
 ![Landing Page](https://user-images.githubusercontent.com/126530288/224444655-93f31890-2b2a-4d4d-b5cf-7bcfaa5656c4.png)
 
-### HomePage
+**HomePage**
 ![HomePage](https://user-images.githubusercontent.com/126530288/224444732-a631d125-3038-4fc2-acf6-d7dbf7440611.png)
 
-### Como funciona? Como alugar?
+**Como funciona? Como alugar?**
 ![Como Funciona_](https://user-images.githubusercontent.com/126530288/224444851-80303e74-bf61-4659-beea-e7755b246ccc.png)
 
  
-## Produtos Disponíveis
+**Produtos Disponíveis**
 ![Produtos](https://user-images.githubusercontent.com/126530288/224444862-aa89a9e8-d0c7-4b10-aba7-32155a2ebd16.png)
 
  
-## Alugar Console
+**Alugar Console**
 ![Switch Img 1](https://user-images.githubusercontent.com/126530288/224445155-23b569f3-9039-4c61-bc75-fdbfd9d63090.png)
 ![Switch Img 2](https://user-images.githubusercontent.com/126530288/224445170-07fbe9e0-8fde-4df9-9af4-c7dfe5ac18b9.png)
 ![Switch Img 3](https://user-images.githubusercontent.com/126530288/224445178-b9ef323e-be00-4dea-a0dc-89079414cd5d.png)
 
   
-## Carrinho de Compras
+**Carrinho de Compras**
 ![Carrinho](https://user-images.githubusercontent.com/126530288/224445256-3e7eb717-6d08-4f53-a4d6-9ce1e6f820f6.png)
 ![Carrinho-1](https://user-images.githubusercontent.com/126530288/224445238-187a0469-2517-4384-b63e-935464f09042.png)
 
-## Pagamento
+**Pagamento**
 ![Carrinho-2](https://user-images.githubusercontent.com/126530288/224445269-468df75e-9816-4409-b7be-1d043800906e.png)
 
-## Status do Pedido
+**Status do Pedido**
 ![Status do Pedido](https://user-images.githubusercontent.com/126530288/224445861-c920b6d9-eb01-455c-94b3-e69a72d364af.png)
 
  
