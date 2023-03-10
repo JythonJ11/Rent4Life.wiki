@@ -1,4 +1,5 @@
 ## Modelagem do Negocio 
+A modelagem foi realizada pensando no negócio como um todo. Os únicos atributos utilizados foram os mais importantes para identificação, como a transação de negócios - pagamento e locação, transação de linha de item - console e carrinho, registro da transação - nas informações de locação e atores do caso de uso - funcionário e cliente. 
 ![Diagrama em branco](https://user-images.githubusercontent.com/126530288/224446786-a88b2ba3-4f1d-4df3-9c0f-b74f523ce1d8.png)
 
 ## Wireframe do Site 
