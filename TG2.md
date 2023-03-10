@@ -3,13 +3,13 @@
 
 # Wireframe do Site - 
 
-## Landing Page
+### Landing Page
 ![Landing Page](https://user-images.githubusercontent.com/126530288/224444655-93f31890-2b2a-4d4d-b5cf-7bcfaa5656c4.png)
 
-## HomePage
+### HomePage
 ![HomePage](https://user-images.githubusercontent.com/126530288/224444732-a631d125-3038-4fc2-acf6-d7dbf7440611.png)
 
-## Como funciona? Como alugar?
+### Como funciona? Como alugar?
 ![Como Funciona_](https://user-images.githubusercontent.com/126530288/224444851-80303e74-bf61-4659-beea-e7755b246ccc.png)
 
  
