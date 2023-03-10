@@ -1,6 +1,6 @@
 ## Modelagem do Negocio 
 A modelagem foi realizada pensando no negócio como um todo. Os únicos atributos utilizados foram os mais importantes para identificação.
-Os métodos utilizados para a confecção do diagrama foram, alista de categoria onde conseguimos obter as seguintes classes nas seguintes categorias: 
+Os métodos utilizados para a confecção do diagrama foram, a lista de categoria onde conseguimos obter as seguintes classes nas seguintes categorias: 
 A transação de negócios - pagamento e locação, transação de linha de item - console e carrinho, registro da transação - nas informações de locação e atores do caso de uso - funcionário e cliente. 
 Contexto: Site de locação que recebe visitas de clientes que desejam realizar locação de consoles.
 Problema: Como podemos modelar eventos de alugar um console? Deve ser desenvolvido um modelo que inclua a estimativa de preço para o aluguel de um ou mais consoles, e delegar a tarefa de separar e conferir o console para um funcionário.
