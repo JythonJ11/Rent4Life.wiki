@@ -1,7 +1,7 @@
-# Modelagem do Negocio 
+## Modelagem do Negocio 
 ![Diagrama em branco](https://user-images.githubusercontent.com/126530288/224446786-a88b2ba3-4f1d-4df3-9c0f-b74f523ce1d8.png)
 
-# Wireframe do Site 
+## Wireframe do Site 
 Link: https://www.figma.com/proto/PxdNiFLxDBtMs2qm7eMP78/Rent-4-Life?node-id=2%3A2042&scaling=min-zoom&page-id=2%3A2042&starting-point-node-id=2%3A2175
 
 **Landing Page**
