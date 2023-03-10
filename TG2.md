@@ -34,9 +34,9 @@
 ![Status do Pedido](https://user-images.githubusercontent.com/126530288/224445861-c920b6d9-eb01-455c-94b3-e69a72d364af.png)
 
  
-## Informações da Empresa
+**Informações da Empresa**
 ![Infos](https://user-images.githubusercontent.com/126530288/224445019-58e49da4-53da-4506-b28d-da4c74824aea.png)
  
-## Login e Cadastro do Cliente
+**Login e Cadastro do Cliente**
 ![Login](https://user-images.githubusercontent.com/126530288/224444990-e83426d1-cec4-4a23-bd19-d9ff3128d47c.png)
 ![Login-2](https://user-images.githubusercontent.com/126530288/224444948-4e5b5507-3b25-41fb-b635-f15cafe62553.png)
