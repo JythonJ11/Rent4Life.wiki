@@ -1,5 +1,15 @@
 ## Modelagem do Negocio 
-A modelagem foi realizada pensando no negócio como um todo. Os únicos atributos utilizados foram os mais importantes para identificação, como a transação de negócios - pagamento e locação, transação de linha de item - console e carrinho, registro da transação - nas informações de locação e atores do caso de uso - funcionário e cliente. 
+A modelagem foi realizada pensando no negócio como um todo. Os únicos atributos utilizados foram os mais importantes para identificação.  
+A transação de negócios - pagamento e locação, transação de linha de item - console e carrinho, registro da transação - nas informações de locação e atores do caso de uso - funcionário e cliente. 
+Contexto: Site de locação que recebe visitas de clientes que desejam realizar locação de consoles.
+Problema: Como podemos modelar eventos de alugar um console? Deve ser desenvolvido um modelo que inclua a estimativa de preço para o aluguel de um ou mais consoles, e delegar a tarefa de separar e conferir o console para um funcionário.
+Fatores:
+•    Um cliente pode alugar vários consoles, desde que haja um controle de fluxo de pagamento e entrega e devolução.
+•    O modelo precisa incluir representações de documentos do mundo real, como locação e console.
+•    O cliente deve visualizar de forma clara os itens selecionados, seus preços e o total geral da compra
+
+
+Como base, utilizamos o padrão de análise E-commerce Carrinho de Compras do slide 15 da aula 4.
 
 ![Diagrama em branco](https://user-images.githubusercontent.com/126530288/224446786-a88b2ba3-4f1d-4df3-9c0f-b74f523ce1d8.png)
 
