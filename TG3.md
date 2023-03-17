@@ -1,5 +1,5 @@
-## 1. REQUISITOS FUNCIONAIS E NÃO FUNCIONAIS
-## 1.1 REQUISITOS FUNCIONAIS
+## 1. Requisitos Funcionais e Não Funcionais 
+## 1.1 Requisitos Funcionais
 O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos aluguéis. Ele necessita dos seguintes requisitos:
 
 * Cadastro de Clientes – Após a validação do CPF, a empresa deve cadastrar o usuário, guardando as informações: código, nome, sobrenome, data de nascimento, telefone para contato, CPF, e-mail, CEP, endereço completo e data de cadastro.
@@ -24,7 +24,7 @@ O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos al
 
 * Emissão da nota fiscal – Após o pagamento, a nota fiscal deve ser emitida contendo informações da empresa, cliente, destinatário, transportadora (opcional), produto, o valor do aluguel e a data. 
 
-## 1.2 REQUISITOS NÃO FUNCIONAIS
+## 1.2 Requisitos Não Funcionais
 ### Segurança
 * Autenticação e autorização: Para garantir a segurança dos dados de locação, é necessário que cada funcionário possua credenciais seguras para acessar o sistema e suas informações. Além disso, a autenticação de dois fatores (2FA) deve ser implementada para adicionar uma camada extra de segurança.
 
