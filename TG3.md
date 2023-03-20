@@ -25,7 +25,7 @@ O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos al
 * Emissão da nota fiscal – Após o pagamento, a nota fiscal deve ser emitida contendo informações da empresa, cliente, destinatário, transportadora (opcional), produto, o valor do aluguel e a data. 
 
 ## 1.2 Requisitos Não Funcionais
-#### Segurança
+**Segurança**
 * Autenticação e autorização: Para garantir a segurança dos dados de locação, é necessário que cada funcionário possua credenciais seguras para acessar o sistema e suas informações. Além disso, a autenticação de dois fatores (2FA) deve ser implementada para adicionar uma camada extra de segurança.
 
 * O sistema deverá ter também camadas de segurança para o acesso das informações com base na função de cada funcionário, garantindo que apenas usuários autorizados possam acessar determinados dados. 
@@ -34,21 +34,21 @@ O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos al
 
 * A empresa também deve manter uma política de segurança documentada e atualizada e essa política deve ser divulgada para todos os colaboradores.  
 
-### Usabilidade
+**Usabilidade**
 * A plataforma deve ser responsiva e adaptável a diferentes dispositivos, como smartphones e tablets, para que os usuários possam acessá-la de onde estiverem.
 
 * O tempo de carregamento da página deve ser rápido para evitar frustração dos usuários e desistências no processo de locação.
 
 * A plataforma deve fornecer opções de suporte ao cliente, como chat online ou telefone, para que os usuários possam obter ajuda em caso de dúvidas ou problemas.
 
-### Fatores Humanos
+**Fatores Humanos**
 * A interface do usuário deve ser intuitiva e fácil de usar, com menus organizados de forma lógica e instruções claras para cada etapa do processo de locação.
 
 * O garantir uma boa navegabilidade por entre as camadas do sistema.
 
 * O processo de locação deve ser simples e fácil de entender, com instruções claras e informações sobre disponibilidade, preços e condições de aluguel.
 
-### Confiabilidade
+**Confiabilidade**
 * O sistema de pagamento deve ser seguro e confiável, garantindo a privacidade e a proteção dos dados dos usuários.
 
 * O sistema deve ser capaz de lidar com um grande volume de tráfego de usuários e transações simultâneas, sem afetar a sua estabilidade ou a velocidade de processamento.
@@ -57,7 +57,7 @@ O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos al
 
 * Controle de Versão: O site deve ser mantido atualizado para garantir que as vulnerabilidades sejam corrigidas e a segurança esteja sempre atualizada para que as informações do cliente sejam mantidas confidenciais. 
 
-### Desempenho
+**Desempenho**
 * O tempo de carregamento da página deve ser rápido, com um limite máximo de alguns segundos, para que os usuários não fiquem frustrados e desistam de utilizar a plataforma.
 
 * O site deve responder rapidamente às solicitações dos usuários, incluindo a pesquisa de consoles disponíveis, os aluguéis e as reservas realizadas.
