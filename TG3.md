@@ -68,7 +68,7 @@ O sistema para a locação de consoles Rent 4 Life trata do gerenciamento dos al
 
 * O sistema deve ser capaz de gerenciar grandes volumes de dados de maneira eficiente. Guardando os dados de clientes, funcionários, histórico de empréstimos, etc. 
 
-### Regras de Negócio 
+### 2. Regras de Negócio 
 * Somente usuários cadastrados podem alugar consoles. 
 * Antes da locação o CPF do cliente deve ser consultado no SERASA, e o score deve estar acima de 500, o que significa um risco médio/baixo para a nossa empresa.
 * O usuário deve concordar com os termos e condições do serviço de locação antes de efetuar o aluguel.
