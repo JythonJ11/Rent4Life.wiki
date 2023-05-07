@@ -4,7 +4,7 @@
 
 **Criador:** a classe reservaController cria objetos carrinho e reserva, pois possui as informações do cliente e do console. Também foi utilizado este principio na classe carrinho pois a mesma cria pagamento. 
 
-**Especialista na Informação:** a classe reservaController é especialista da informação ao criar uma reserva, já que tem acesso às informações de estoque e de pagamento. Tal qual, console também pode ser especialista da informação pois possui as suas proprias informações como preço e disponibilidade.
+**Especialista na Informação:** a classe reservaController é especialista da informação ao criar uma reserva, já que tem acesso às informações de estoque e de pagamento. Tal qual, console também é especialista da informação pois possui as suas próprias informações como preço e disponibilidade.
 
 **Acoplamento Baixo:** a classe reservaController tem baixo acoplamento com as classes carrinho e console, para que se necessário no futuro possam ser substituídas facilmente por outras classes.
 
