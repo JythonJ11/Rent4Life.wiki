@@ -1,21 +1,17 @@
 # Modelos de interação com aplicação de padrões GRASP
 
-![DiagramaReserva](https://user-images.githubusercontent.com/126530288/236693769-8575714f-a83f-4f56-a4b2-69ee66d9a2ad.jpg)
+![DiagramaReserva](https://github.com/JythonJ11/Rent4Life/assets/126530288/6ea9fe03-4e34-498c-8ac2-a24aaa5ee349)
 
-**Criador:** a classe reservaController cria objetos carrinho e reserva, pois possui as informações do cliente e do console. Também foi utilizado este principio na classe carrinho pois a mesma cria pagamento. 
+**Especialista na Informação:** utilizamos a classe *Carrinho* como especialista da informação, pois a mesma possui a informação de quantos consoles foram alugados, e também a forma de pagamento para a criação de uma *Reserva*.
 
-**Especialista na Informação:** a classe reservaController é especialista da informação ao criar uma reserva, já que tem acesso às informações de estoque e de pagamento. Tal qual, console também é especialista da informação pois possui as suas próprias informações como preço e disponibilidade.
+**Controlador:** utilizamos a classe *reservaController* como controladora, pois gerencia a criação de *Carrinho*, consulta de *Estoque*, criação de *Reserva* e outras operações do sistema.
 
-**Acoplamento Baixo:** a classe reservaController tem baixo acoplamento com as classes carrinho e console, para que se necessário no futuro possam ser substituídas facilmente por outras classes.
+**Criador:** utilizamos a Classe *reservaController* e *Carrinho* como criador, pois a *reservaController* tem a responsabilidade de criar *Carrinho* e *Reserva*, e a *Carrinho* cria *Console* e *Pagamento*.
 
-**Controlador:** a classe reservaController é o controlador pois gerencia a criação de carrinho, consulta de estoque, criação de reserva e outras operações.
+**Coesão Alta:** utilizamos este principio com a classe *Carrinho*, uma vez que a mesma tem a responsabilidade exclusiva de criar *Console* e *Pagamento*.
 
-**Coesão Alta:** a classe carrinho tem a responsabilidade exclusiva de gerenciar os itens adicionados pelo cliente.
+**Acoplamento Baixo:** utilizamos acoplamento baixo no projeto uma vez que a *reservaController* passa a responsabilidade de criar *Console* e criar o *Pagamento* diretamente para a classe *Carrinho*.
 
-**Polimorfismo:** as classes carrinho e console foram projetadas para permitir a adição de novos tipos de consoles e itens adicionais.
+**Polimorfismo:** utilizamos polimorfismo *Console*, uma vez que podemos ter vários tipos de consoles, que serão adicionados a classe *Carrinho*.
 
-**Fabricação:** a classe reservaController crias os objetos reserva e carrinho.
-
-**Indireção:** a classe reservaController pode se comunicar com a classe estoque por meio de uma interface.
-
-**Variações Protegidas:** a classe carrinho foi feita para permitir a adição de novos itens sem afetar a criação de reservas.
+**Fabricação (Invenção Pura):** utilizamos esse padrão na classe *telaReserva*.
