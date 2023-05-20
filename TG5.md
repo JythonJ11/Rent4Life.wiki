@@ -1,1 +1,1 @@
-# TG5 - Diagrama de Componentes
+# Diagrama de Componentes
